@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Nicholas Deno’s IT portfolio. Explore a 16-system homelab, infrastructure monitoring, restart automation and incident recovery.">
+<title>Nicholas Deno — IT Portfolio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,sans-serif;color:#10223a;background:#f5f8fb}a{color:inherit;text-decoration:none}a:hover,summary:hover{text-decoration:underline;text-underline-offset:5px}a:focus-visible,summary:focus-visible{outline:3px solid #ed973b;outline-offset:5px}header,footer{background:#081729;color:#fafcff}header{background:radial-gradient(ellipse at 76% 52%,#103553,transparent 43%),#081729}.wrap{width:min(90%,1150px);margin:auto}nav,.row,footer .wrap{display:flex;align-items:center;gap:26px;flex-wrap:wrap}nav{min-height:84px;border-bottom:1px solid #ffffff21;font-size:14px;font-weight:600}nav a:first-child{margin-right:auto;display:flex;gap:12px;align-items:center;font-size:17px}b.logo{border:1px solid #63ebd7;color:#63ebd7;padding:4px 7px;letter-spacing:-1px;border-radius:9px}nav a:last-child{color:#64e8d3}.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;padding:54px 0 65px}.tag,small{font:600 12px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.8px;color:#06685e}.hero .tag{color:#66e6d2}.tag:before{content:'';display:inline-block;width:30px;height:2px;background:currentColor;vertical-align:middle;margin-right:12px}h1,h2,h3{line-height:1.1;letter-spacing:-.045em;margin:0}h1{font-size:clamp(46px,6vw,79px);margin:18px 0}h2{font-size:clamp(32px,4vw,46px);margin:10px 0 32px}h3{font-size:24px;margin:20px 0 12px}.hero p{font-size:18px;max-width:505px;color:#c5d3e4;margin:20px 0 30px}.row{gap:14px}.btn{display:inline-block;border-radius:8px;padding:12px 20px;font-size:15px;font-weight:650;border:1px solid #668299}.primary{background:#64ebd2;color:#081729;border-color:transparent}.btn:hover{background:white;color:#081729;text-decoration:none}svg{width:100%;display:block}.wire{stroke-dasharray:8 115;animation:flow 5s linear infinite}@keyframes flow{to{stroke-dashoffset:-246}}@media(prefers-reduced-motion:reduce){.wire{animation:none}}section{padding:60px 0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}article,details{background:white;border:1px solid #dce4ed;border-radius:14px;padding:26px}article{display:flex;flex-direction:column;align-items:start}article p,details p{color:#425570;margin:0 0 24px}article a{margin-top:auto;font-weight:650;color:#00675d}small{letter-spacing:1px;font-size:11px}#recovery{border-top:1px solid #d6e2eb}details{margin-top:12px;padding:20px 24px}summary{font-weight:650;cursor:pointer}details p{max-width:75ch;margin:16px 0}footer .wrap{justify-content:space-between;padding:30px 0;font-size:14px}
+@media(max-width:850px){.hero,.cards{grid-template-columns:1fr}.hero{padding:44px 0 18px}svg{max-width:460px;margin:auto}nav{gap:16px}nav a:first-child span{display:none}section{padding:40px 0}}@media(max-width:490px){nav{gap:12px;font-size:13px;min-height:70px}.hero p{font-size:16px}.btn{padding:10px 13px;font-size:14px}.row{gap:10px}h1{font-size:11vw}}
+</style></head>
+<body id="top">
+<header><div class="wrap">
+<nav aria-label="Main"><a href="#top" aria-label="Nicholas Deno home"><b class="logo">ND</b><span>Nicholas Deno</span></a><a href="#projects">Projects</a><a href="#recovery">Recovery</a><a href="https://github.com/chpmnk0924nd-dotcom">GitHub ↗</a></nav>
+<div class="hero"><div>
+<div class="tag">IT support &amp; infrastructure</div>
+<h1>Nicholas Deno</h1>
+<p>I run a 16-system homelab where I build monitoring tools, automate Windows and Linux maintenance, and test how to bring services back after a failure.</p>
+<div class="row"><a class="btn primary" href="#projects">Explore projects ↓</a><a class="btn" href="#recovery">Recovery notes</a></div>
+</div>
+<svg viewBox="0 0 520 400" role="img" aria-label="Illustration of a server stack connecting monitoring, identity, backups and automation.">
+<defs>
+<pattern id="grid" width="64" height="32" patternUnits="userSpaceOnUse"><path d="M0 0L64 32M0 32L64 0" stroke="#609acc" opacity=".14" fill="none"/></pattern>
+<linearGradient id="lid" x2="1" y2="1"><stop stop-color="#3371a1"/><stop offset="1" stop-color="#102d50"/></linearGradient>
+<g id="unit" stroke="#63bfec" stroke-linejoin="round"><path d="M-93 0L0 46 93 0V30L0 76 -93 30Z" fill="#091d36"/><path d="M0 46V76L93 30V0Z" fill="#18456a"/><path d="M-93 0L0 -46 93 0 0 46Z" fill="url(#lid)"/><path d="M-79 19l30 15m7 3 5 2m6 3 5 2" stroke="#66ffe0" stroke-width="3"/><path d="M16 53l62 -31" stroke="#6eb1da" stroke-width="4" stroke-dasharray="2 4"/></g>
+<g id="node"><path d="M-32 0L0 16 32 0V8L0 24 -32 8Z" fill="#0d4560" stroke="#45b2c9"/><path d="M-32 0L0 -16 32 0 0 16Z" fill="#11647a" stroke="#64ebd2"/><circle r="6" fill="#86ffeb"/></g>
+<path id="paths" d="M71 105L160 150V210L260 260 360 210V150L449 105M71 288L175 236M449 288L345 236"/>
+</defs>
+<path fill="url(#grid)" d="M0 55H520V350H0Z"/>
+<g stroke="#4aced0" fill="none"><use href="#paths"/><use href="#paths" class="wire" stroke="#baffef" stroke-width="4"/></g>
+<g transform="translate(260 111)"><use href="#unit" y="114"/><use href="#unit" y="76"/><use href="#unit" y="38"/><use href="#unit"/><path d="M-45 0H-18L-9 -14 4 15 14 0H45" fill="none" stroke="#84ffe3" stroke-width="4"/></g>
+<use href="#node" x="71" y="105"/><use href="#node" x="449" y="105"/><use href="#node" x="71" y="288"/><use href="#node" x="449" y="288"/>
+<g fill="#b8e7fa" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="1"><text x="71" y="72">MONITORING</text><text x="449" y="72">IDENTITY</text><text x="71" y="341">BACKUPS</text><text x="449" y="341">AUTOMATION</text></g></svg>
+</div></div></header>
+<main class="wrap"><section id="projects"><div class="tag">Selected work</div><h2>Inside my homelab</h2>
+<div class="cards">
+<article><small>01 / Monitoring</small><h3>LabWatch</h3><p>I built a Python and PostgreSQL dashboard to check service availability, track incidents and compare reliability across 24 hours and seven days.</p><a href="https://github.com/chpmnk0924nd-dotcom/labwatch">View the dashboard code ↗</a></article>
+<article><small>02 / Automation</small><h3>PatchWatch</h3><p>I separated restart approvals from execution using PostgreSQL roles. I verified that the worker rejected expired, revoked and reused approvals.</p><a href="#patch">Read the restart checks ↓</a></article>
+<article><small>03 / Security</small><h3>Wazuh monitoring</h3><p>I deployed Wazuh in a separate VM and resolved an agent version mismatch. All three Ubuntu nodes in my k3s cluster reported as active.</p><a href="https://github.com/chpmnk0924nd-dotcom/homelab-infrastructure/blob/main/security/wazuh.md">See the deployment notes ↗</a></article>
+</div></section>
+<section id="recovery"><div class="tag">Field notes</div><h2>Troubleshooting and recovery</h2>
+<details open><summary>Restoring DNS after a power outage</summary><p>The Windows host could reach the gateway, but direct DNS queries to the domain controller failed. The physical network adapter held the host address while the Hyper-V virtual adapter had a fallback address. I moved the LAN settings to the virtual adapter and verified direct DNS resolution.</p></details>
+<details><summary>Testing a restore after a Veeam backup failed</summary><p>I found disk retries and a USB reset in the Windows event log. After a controlled shutdown, I changed USB ports and reran the backup. I restored a file to a separate folder and compared SHA-256 hashes. The restored file matched the original. The cause of the USB timeout remains open.</p></details>
+<details id="patch"><summary>Preventing a duplicate restart in PatchWatch</summary><p>I tested whether two attempts could use the same approval. The first claim succeeded and the second failed. I also checked that a change in the boot session blocked dispatch. In a dry run on a Windows host with no restart pending, the worker took no action.</p></details>
+</section></main>
+<footer><div class="wrap"><strong>Nicholas Deno · IT portfolio</strong><a href="#top">Back to top ↑</a></div></footer>
+<script>function reveal(){if(location.hash==='#patch') document.getElementById('patch').open=true}addEventListener('hashchange',reveal);reveal()</script>
+</body></html>
