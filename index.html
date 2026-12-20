@@ -23,14 +23,26 @@
 @media(max-width:740px){.jump{grid-template-columns:repeat(2,1fr)}.jump a{font-size:13px}.jump b{font-size:19px}.signals ol{grid-template-columns:1fr;gap:21px}.signals li{padding:10px}.signals li+li:before{content:'↓';top:-22px;left:calc(50% - 10px)}#signalButtons{display:grid;grid-template-columns:1fr 1fr}.signals button{font-size:14px;padding:11px 4px}.bench figure{padding:16px}.speed{font-size:13px}.speed strong{font-size:17px}nav{display:grid;grid-template-columns:repeat(3,1fr);gap:9px 4px;text-align:center;padding:14px 0;font-size:13px}nav a:first-child{grid-column:1/-1;margin:auto}nav a:first-child span{display:inline}nav a:nth-child(4){white-space:nowrap}nav a:last-child{grid-column:2}nav a:nth-child(5){grid-column:1}nav a:nth-child(6){grid-column:2}.bench small{letter-spacing:1px}}
 @media(max-width:740px){nav{display:flex;justify-content:center;gap:10px 16px}nav a:first-child{width:100%;justify-content:center}}
 #approval{background:#e6f4f2;border:1px solid #a6d9d2;border-radius:14px;margin-top:24px;padding:clamp(18px,3vw,32px)}#approval p{max-width:78ch}#approval select,#approval button{max-width:100%;padding:11px;border:1px solid #8dbab8;background:white;border-radius:8px;font:600 14px system-ui;color:#0a3443;cursor:pointer}#approval #claim{color:white;background:#00675d}#approval a{font-weight:650;color:#00675d}#decision{font-weight:600;min-height:28px}#approval :focus-visible{outline:3px solid #bb5a12;outline-offset:3px}.collection details:target{border-color:#07877d}
-</style></head>
+.lw,.rig{border-radius:16px;overflow:hidden;border:1px solid #c4d7e4;background:white}
+.lwhead,.lwlinks,.facebox label,.bearing{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.lwhead{background:#081729;color:white;padding:16px 24px}.lwhead span{color:#72ebd5;font:600 13px monospace}.lwgrid{display:grid;grid-template-columns:232px 1fr}.lwmenu{display:grid;align-content:start;gap:4px;background:#102a44;padding:16px}
+.lwmenu button{background:transparent;border:1px solid transparent;color:#e6f1fd;border-radius:7px;padding:10px 12px;font:600 14px system-ui;cursor:pointer;text-align:left}.lwmenu button:hover{border-color:#70e9d2}.lwmenu button[aria-pressed=true]{background:#71ebd5;color:#082239}.lwmenu button:focus-visible,#pan:focus-visible{outline:3px solid #ffbb62;outline-offset:2px}
+#lwview{padding:clamp(18px,3vw,40px)}#lwview h3{margin:9px 0 12px;font-size:27px}#lwview p,.parts p,.rigtext p{color:#425570;max-width:68ch}#lwview dl{margin:22px 0}#lwview dl div{display:flex;justify-content:space-between;gap:9px;padding:10px 12px;background:#eff5f9;border-bottom:2px solid white;border-radius:5px}#lwview dd{margin:0;font-weight:700;text-align:right}#lwview a,.lwlinks a{color:#00675d;font-weight:650}.lwlinks{justify-content:flex-start;gap:12px 28px;font-size:15px;margin:22px 0}
+.rig{display:grid;grid-template-columns:44% 1fr}.facebox,.rigtext{padding:clamp(20px,3vw,38px)}.facebox{display:flex;flex-direction:column;justify-content:center;background:radial-gradient(ellipse at center,#154869,#081729 77%);color:white}.facebox small,#degrees{color:#72ebd5}.boardface{background:radial-gradient(circle at 4% 8%,#9cbccc 3px,transparent 4px),radial-gradient(circle at 96% 8%,#9cbccc 3px,transparent 4px),radial-gradient(circle at 4% 92%,#9cbccc 3px,transparent 4px),radial-gradient(circle at 96% 92%,#9cbccc 3px,transparent 4px),#16464e;border:1px solid #47999a;border-radius:13px;width:86%;margin:28px auto;padding:5%;box-shadow:0 6px #052029,0 16px 30px #0005;transform:perspective(620px) rotateY(var(--turn,0deg))}
+.screen{background:#020c17;border:5px solid #172b3d;box-shadow:0 0 0 1px #4e687e;border-radius:8px;padding:15% 9%}.eyes{display:flex;justify-content:space-around;animation:blink 5.4s infinite}.eyes i{display:grid;place-items:center;width:34%;aspect-ratio:1/1.14;border-radius:48%;background:#72f4dd;box-shadow:0 0 20px #69edd785}.eyes i:after{content:'';width:38%;height:58%;border-radius:50%;background:radial-gradient(circle at 64% 23%,white 9%,#081729 12%);transform:translateX(var(--eye,0%))}
+@keyframes blink{0%,43%,47%,86%,89%,100%{transform:scaleY(1)}45%,87.5%{transform:scaleY(.05)}}@media(prefers-reduced-motion:reduce){.eyes{animation:none}}
+.bearing{color:#b3cfe4;font:12px monospace;order:5}.facebox label{font-size:14px;font-weight:600}#pan{accent-color:#72ebd5;width:100%;height:34px;cursor:pointer;margin:0}
+.parts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 28px}.parts>div{border:1px solid #d6e2eb;background:white;padding:21px;border-radius:14px}.parts h3{font-size:20px;margin:12px 0}.parts p{margin:0;font-size:15px}
+@media(max-width:850px){.lwgrid,.rig,.parts{grid-template-columns:1fr}.lwmenu{grid-template-columns:repeat(3,1fr);padding:10px}.lwmenu button{text-align:center;padding:10px 3px;font-size:13px}.boardface{max-width:330px;padding:20px}.facebox{padding:24px max(20px,8%)}}
+@media(max-width:540px){.lwmenu{grid-template-columns:repeat(2,minmax(0,1fr))}.lwmenu button{font-size:12px;overflow-wrap:anywhere}.lwmenu button:first-child{grid-column:1/-1}.lwhead{padding:15px;gap:6px}#lwview dl{font-size:13px}.boardface{padding:14px;width:96%}.lwlinks{flex-direction:column;align-items:flex-start}}
+@media(min-width:741px) and (max-width:1020px){nav{gap:14px;font-size:13px}}@media(max-width:740px){nav{gap:9px 13px}} .lwgrid{min-width:0} #lwview{min-width:0;overflow-wrap:anywhere} .facebox{min-width:0} .facebox .screen{padding:15% 9%}</style></head>
 <body id="top">
 <header><div class="wrap">
-<nav aria-label="Main"><a href="#top" aria-label="Nicholas Deno home"><b class="logo">ND</b><span>Nicholas Deno</span></a><a href="#about">About</a><a href="#projects">Projects</a><a href="#ai">AI &amp; robotics</a><a href="#recovery">Recovery</a><a href="#badges">Badges</a><a href="https://github.com/chpmnk0924nd-dotcom">GitHub ↗</a></nav>
+<nav aria-label="Main"><a href="#top" aria-label="Nicholas Deno home"><b class="logo">ND</b><span>Nicholas Deno</span></a><a href="#about">About</a><a href="#projects">Projects</a><a href="#suite">LabWatch</a><a href="#robot">Robotics</a><a href="#ai">AI</a><a href="#recovery">Recovery</a><a href="#badges">Badges</a><a href="https://github.com/chpmnk0924nd-dotcom">GitHub ↗</a></nav>
 <div class="hero"><div>
 <div class="tag">IT support &amp; infrastructure</div>
 <h1>Nicholas Deno</h1>
-<p>I run a 16-system homelab. I build monitoring tools, automate Windows and Linux maintenance, and run local AI across two GPUs. Here’s how I test what works and troubleshoot what breaks.</p>
+<p>I run a 16-system homelab. I built LabWatch to monitor it and a desktop robot that reads the results aloud. I also automate Windows and Linux maintenance and run local AI across two GPUs.</p>
 <div class="row"><a class="btn primary" href="#projects">Explore projects ↓</a><a class="btn" href="#tour">Tour the lab ↓</a></div>
 </div>
 <svg viewBox="0 0 520 400" role="img" aria-label="Illustration of a server stack connecting monitoring, identity, backups and automation.">
@@ -86,7 +98,7 @@ const systems=[
 ['Hyper-V','Virtual networking','M3 3h8v7H3zM13 14h8v7h-8zM7 10v7h6M17 14V7h-6','My Windows host runs the domain controller. I plan the order of shutdowns and restarts so I can restore DNS and sign in locally if needed.','After a power outage, I traced a DNS failure to the host address being assigned to the wrong network adapter.','#recovery'],
 ['OPNsense','Network gateway','M12 2l9 4v5q0 7-9 11Q3 18 3 11V6zM8 12l3 3 5-6','I manage network access and DHCP reservations for lab devices. Stable addresses let me match monitoring results to the right machine.','I test the gateway and the DNS server separately. A working gateway can still leave a host unable to resolve internal names.','#recovery'],
 ['PostgreSQL','Data & permissions','M3 6a9 4 0 1 0 18 0a9 4 0 1 0-18 0M3 6v12a9 4 0 0 0 18 0V6M3 12a9 4 0 0 0 18 0','PostgreSQL stores monitoring history and controls access to PatchWatch maintenance requests. I gave the operator and executor separate roles.','I verified that the operator could submit a request while direct access to the underlying maintenance tables stayed blocked.','#patch'],
-['LabWatch','Service monitoring','M2 12h5l3-8 4 16 3-8h5','I built a Flask dashboard to track service health across my 16-system lab. It checks DNS, TCP ports and HTTP responses, then records results in PostgreSQL.','When Windows reported zero updates but the dashboard still showed a warning, I added a separate check for pending restarts.','#labwatch'],
+['LabWatch','Service monitoring','M2 12h5l3-8 4 16 3-8h5','I built a Flask dashboard to track service health across my 16-system lab. It checks DNS, TCP ports and HTTP responses, then records results in PostgreSQL.','When Windows reported zero updates but the dashboard still showed a warning, I added a separate check for pending restarts.','#suite'],
 ['Proxmox','Virtualization','M3 7l9-5 9 5-9 5zM3 12l9 5 9-5M3 17l9 5 9-5','I built a Proxmox host to run Linux virtual machines. A cloud-init template gives me a repeatable starting point for new guests.','Before deploying Wazuh, I used snapshots and a separate virtual machine to limit the effect of changes on other lab services.','proxmox/cloud-init-template.md'],
 ['Living Machine','Voice & robotics','M4 7h16v13H4zM12 7V3M10 3h4M8 12v2M16 12v2M9 17h6','I connected a Fedora voice assistant to LabWatch. When I ask for a lab report, it reads the monitoring summary aloud.','I separated spoken reports from update requests. In the prototype, an update request waits for administrator approval.','#robot'],
 ['Kubernetes','Container operations','M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10','I deployed a k3s cluster with one control plane and two Ubuntu workers. Prometheus collects metrics and Grafana shows node health.','I checked the Prometheus targets and compared them with the dashboard to confirm metrics were reaching Grafana.','kubernetes/k3s-cluster.md'],
@@ -117,7 +129,7 @@ function render(i){
  content='<small>Recovery verified · Simulation</small><h3>DNS is responding</h3><p>The host can reach the domain controller and resolve internal names again. The gateway stayed reachable throughout.</p><p>Testing DNS separately helped me identify a host networking issue.</p><a href="#recovery">Read the recovery notes ↓</a>';
  }else{
  const local=url.startsWith('#');
- content='<small>'+role+'</small><h3>'+name+'</h3><p>'+desc+'</p><p>'+example+'</p><a href="'+(local?url:'https://github.com/chpmnk0924nd-dotcom/homelab-infrastructure/blob/main/'+url)+'">'+(local?({'#labwatch':'Try the update case study','#patch':'See the restart checks','#robot':'Explore the hardware','#recovery':'Read the recovery notes'})[url]+' ↓':'View deployment notes ↗')+'</a>';
+ content='<small>'+role+'</small><h3>'+name+'</h3><p>'+desc+'</p><p>'+example+'</p><a href="'+(local?url:'https://github.com/chpmnk0924nd-dotcom/homelab-infrastructure/blob/main/'+url)+'">'+(local?({'#suite':'Explore LabWatch','#patch':'See the restart checks','#robot':'Explore the hardware','#recovery':'Read the recovery notes'})[url]+' ↓':'View deployment notes ↗')+'</a>';
  if(mode===1)content+='<button class="advance" type="button">Return to DNS check →</button>';
  }
  q('#readout').innerHTML=content;
@@ -131,17 +143,55 @@ render(4);
 </script>
 <section id="projects"><div class="tag">Selected work</div><h2>Selected projects</h2>
 <div class="cards">
-<article><small>01 / Monitoring</small><h3>LabWatch</h3><p>I built a Python and PostgreSQL dashboard to check service availability, track incidents and compare reliability across 24 hours and seven days.</p><a href="#labwatch">Explore the case study ↓</a></article>
+<article><small>01 / Monitoring</small><h3>LabWatch</h3><p>I built a Flask and PostgreSQL dashboard for 16 systems. It brings patching, VM backup coverage, file freshness and security reports into one place.</p><a href="#suite">Explore LabWatch ↓</a></article>
 <article><small>02 / Automation</small><h3>PatchWatch</h3><p>I separated restart approvals from execution using PostgreSQL roles. I tested a one-time approval process that rejects expired, revoked and reused restart requests.</p><a href="#approval">Test the restart rules ↓</a></article>
 <article><small>03 / Security</small><h3>Wazuh monitoring</h3><p>I deployed Wazuh in a separate VM and resolved an agent version mismatch. All three Ubuntu nodes in my k3s cluster reported as active.</p><a href="https://github.com/chpmnk0924nd-dotcom/homelab-infrastructure/blob/main/security/wazuh.md">See the deployment notes ↗</a></article>
 <article><small>04 / Local AI</small><h3>Project Genesis</h3><p>I connected two machines running different GPUs to one inference router. I also built a review process for adding study notes to the assistant’s knowledge base.</p><a href="#ai">Compare the GPU results ↓</a></article>
-<article><small>05 / Robotics</small><h3>Living Machine</h3><p>I combined camera tracking, animated eyes and sensors with a voice assistant. It can read a LabWatch report aloud when I ask how the lab is doing.</p><a href="#robot">Explore the hardware ↓</a></article>
+<article><small>05 / Robotics</small><h3>Living Machine</h3><p>I built a robot by hand using an Arduino UNO Q, ESP32 boards and Raspberry Pi hardware. I wired the sensors and programmed the eyes and servo to move together.</p><a href="#robot">Try the servo demo ↓</a></article>
 <article><small>06 / Development</small><h3>Web and desktop apps</h3><p>I built a resettable SQL practice environment, a calendar with per-user data access and a recipe planner that combines shopping lists.</p><a href="#apps">Browse the code ↓</a></article>
 </div></section>
-<section id="work" class="collection"><div class="tag">Systems administration</div><h2>Running the lab</h2><details><summary>LabWatch and PerformanceWatch · From service checks to GPU telemetry</summary><p>I built LabWatch with Flask and PostgreSQL so I could review Windows, Linux and FreeBSD services from one place. PerformanceWatch tracks CPU load and temperature, memory, disk and network activity. I added an inference view to compare GPU workloads and generation speeds as requests run.</p><a class="evidence" href="https://github.com/chpmnk0924nd-dotcom/labwatch">Explore LabWatch ↗</a></details>
+<section id="suite" class="collection" aria-labelledby="suite-title">
+<div class="tag">Featured project · Python, Flask &amp; PostgreSQL</div>
+<h2 id="suite-title">LabWatch</h2>
+<p class="lead">I built LabWatch to answer the questions I used to check one machine at a time. Which services are down? Which updates need a restart? If a VM fails, how recent is its last backup?</p>
+<div class="lw">
+<div class="lwhead"><strong>LabWatch</strong><span>Interactive demo · Sample data</span></div>
+<div class="lwgrid">
+<div class="lwmenu" role="group" aria-label="Choose a LabWatch view"></div>
+<div id="lwview" aria-live="polite" aria-atomic="true"></div>
+</div></div>
+<p class="lwlinks"><a href="#labwatch">Windows update case study ↓</a><a href="#approval">Test restart approvals ↓</a><a href="https://github.com/chpmnk0924nd-dotcom/labwatch">LabWatch source ↗</a></p>
+<details><summary>How I separate a successful backup from a successful recovery</summary>
+<p>I check whether the backup ran, how old the files are and which guests have coverage. Then I test the data. During a Veeam recovery exercise, I read a 436.38 GiB backup chain and restored a file to a separate location. Its SHA-256 hash matched the original.</p>
+<p>I also tested how my integrity check handles changed and missing files. The restore exercise verified one file. A complete VM restore would require a separate test.</p>
+<a class="evidence" href="#veeam">Read the USB storage incident ↓</a></details>
+</section>
+<script>
+(()=>{
+const views=[
+['Overview','Service health','I check DNS, TCP ports and HTTP responses from one dashboard. I keep incident history and compare service reliability over 24 hours and seven days.',[['Windows DNS','Responding'],['Linux web service','Responding'],['Backup age','Review']], 'A service can be online even when its backup is overdue. I check those signals separately.','#tour','Tour the systems'],
+['PatchWatch','Maintenance & restarts','I built a queue for Windows and Linux maintenance. Before dispatching a restart, I check approval, the boot session and whether the host still needs it.',[['Updates pending','0'],['Restart required','Yes'],['Approval','Waiting']], 'A scan can return zero pending updates while a restart is still needed. The worker waits for authorization.','#approval','Test a restart approval'],
+['RestoreWatch','VM backup coverage','I compare the Proxmox guest inventory with available backup records and track coverage over time. The dashboard separates current, stale and missing records.',[['Guest A','Current'],['Guest B','Stale'],['Guest C','Missing']], 'Two of three guests have a backup record. Only one is current. I investigate the missing guest first.','https://github.com/chpmnk0924nd-dotcom/labwatch/blob/main/app.py','Inspect the coverage logic'],
+['Backups','Backup freshness','I compare each configured backup path with its own age limit. I also scheduled weekly LabWatch backups and reviewed the job log.',[['File age','31 hours'],['Age limit','24 hours'],['Status','Warning']], 'The file exists but is seven hours overdue. I check the job log before retrying, then verify the backup separately.','#veeam','Read the recovery test'],
+['SecurityWatch','Linux security review','I wrote a Python script to summarize SSH activity, CrowdSec alerts, reverse proxy requests and listening ports on Ubuntu. LabWatch displays the latest report.',[['Failed SSH logins','3'],['CrowdSec alerts','1'],['New listening ports','0']], 'I compare timestamps and check for successful logins before drawing conclusions. Failed attempts alone do not establish a compromise.','https://github.com/chpmnk0924nd-dotcom/homelab-security-watch/blob/main/security-watch.py','Read the reporting script'],
+['PerformanceWatch','System & GPU metrics','I added CPU load and temperature, memory, disk, network and inference monitoring. I can compare work across my Windows and Fedora GPUs.',[['Windows GPU','Available'],['Fedora GPU','Available'],['Work split','50% each']], 'I corrected the generation speed calculation and compared both machines during simultaneous requests.','#ai','See the measured results'],
+['CapacityWatch','Storage capacity','I use storage readings to spot volumes that may run out of room before a backup or update.',[['Total storage','500 GiB'],['Used','455 GiB'],['Free','45 GiB']], 'With only 9% free, I check expected backup size and retention before scheduling another job.','#work','Explore storage and VM work'],
+['ConfigWatch','Configuration review','I use configuration checks alongside service health. A working connection to the gateway can hide an incorrect network adapter setting.',[['Gateway','Reachable'],['Direct DNS','Timeout'],['Adapter','Review']], 'I compare the host configuration with the expected virtual switch assignment before changing DNS settings.','#tour','Try the DNS outage'],
+['IdentityWatch','Domain services','I review domain membership, DNS and trust separately. My recovery checks include a secure-channel test and a comparison of domain identifiers.',[['Domain joined','Yes'],['DNS lookup','Passed'],['Secure channel','Failed']], 'A joined machine can still have broken trust. I verified local access before repairing the domain relationship.','#trust','Read the trust recovery']
+];
+const menu=document.querySelector('.lwmenu'),panel=document.getElementById('lwview');
+function pick(i){
+ const [name,title,body,rows,note,url,action]=views[i];
+ Array.from(menu.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ panel.innerHTML='<small>'+name+'</small><h3>'+title+'</h3><p>'+body+'</p><dl>'+rows.map(([k,v])=>'<div><dt>'+k+'</dt><dd>'+v+'</dd></div>').join('')+'</dl><p>'+note+'</p><a href="'+url+'">'+action+(url.startsWith('#')?' ↓':' ↗')+'</a>';
+}
+views.forEach(([label],i)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-controls','lwview');b.onclick=()=>pick(i);menu.append(b)});pick(0);
+})();
+</script>
+<section id="work" class="collection"><div class="tag">Systems administration</div><h2>Running the lab</h2><details><summary>LabWatch and PerformanceWatch · From service checks to GPU telemetry</summary><p>I monitor Windows, Linux and FreeBSD services and compare 24-hour and seven-day reliability. PerformanceWatch tracks CPU load and temperature, memory, disk and network activity. I added an inference view to compare GPU workloads and generation speeds as requests run.</p><a class="evidence" href="https://github.com/chpmnk0924nd-dotcom/labwatch">Explore LabWatch ↗</a></details>
 <details><summary>PatchWatch · One maintenance queue for Windows and Linux</summary><p>I used Windows scheduled tasks and remote Linux package commands to run updates. When an Ubuntu Desktop job returned exit code 100, I restarted that machine and confirmed the retry succeeded. I also validated a remote Fedora update with DNF. I check the result of each job before deciding whether a restart is appropriate.</p></details>
 <details><summary>PostgreSQL and systemd · Limiting restart permissions</summary><p>I separated operator, controller and executor roles. I restricted database access and supplied credentials through systemd. In tests, the operator could submit a maintenance request while direct table access was denied. I checked the audit trail and verified that the worker skipped a healthy host with no pending restart.</p></details>
-<details><summary>Backup and configuration monitoring · Six LabWatch modules</summary><p>Alongside LabWatch and PatchWatch, I organized restore history, storage capacity, configuration and identity checks into RestoreWatch, CapacityWatch, ConfigWatch and IdentityWatch. I also scheduled a weekly LabWatch backup and checked the task log. I test recoverability separately by restoring files.</p></details>
+<details><summary>Backup scheduling and configuration checks</summary><p>Alongside LabWatch and PatchWatch, I organized restore history, storage capacity, configuration and identity checks into RestoreWatch, CapacityWatch, ConfigWatch and IdentityWatch. I also scheduled a weekly LabWatch backup and checked the task log. I test recoverability separately by restoring files.</p></details>
 <details><summary>OPNsense and Active Directory · Addressing, DNS and time</summary><p>I configured Kea DHCP reservations for lab devices, checked Windows DNS forwarding and tested hostname resolution. I used domain controller diagnostics and time-service events to investigate an intermittent time advertisement issue.</p><a class="evidence" href="https://github.com/chpmnk0924nd-dotcom/homelab-infrastructure/blob/main/windows/dns-ip-management.md">Read the DNS notes ↗</a></details>
 <details><summary>Proxmox and Hyper-V · Building hosts and deploying guests</summary><p>I assembled a Proxmox host, deployed Ubuntu Server and Desktop guests, and configured virtual networking across Windows and Linux. I used cloud-init to prepare repeatable VM deployments and checked Proxmox backup logs for individual VM completion. </p><a class="evidence" href="https://github.com/chpmnk0924nd-dotcom/homelab-infrastructure/blob/main/proxmox/cloud-init-template.md">See the VM template ↗</a></details>
 <details><summary>Kubernetes · Checking the monitoring pipeline</summary><p>I joined two Ubuntu workers to a k3s control plane. I exposed kube-state-metrics, checked Prometheus targets and confirmed Grafana showed node metrics. I validated Loki for logs and tested Alertmanager email delivery. I also integrated CrowdSec metrics. </p><a class="evidence" href="https://github.com/chpmnk0924nd-dotcom/homelab-infrastructure/blob/main/monitoring/prometheus-grafana.md">View monitoring notes ↗</a></details>
@@ -202,11 +252,43 @@ controls.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
 <p>These measurements describe a single lab run. Model settings and workload affect throughput.</p></figure></div>
 <details><summary>How I manage memory and reviewed knowledge</summary><p>I run Qwen3 8B locally with llama.cpp. I use separate SQLite databases for conversation memory and study material. New notes wait for human approval before the assistant can retrieve them as trusted references.</p><p>In one validation run, eight of nine entries were approved. All 11 regression tests passed, including duplicate detection and checks for empty, oversized, unsupported or out-of-folder imports.</p></details>
 <details><summary>How I tested the local inference service</summary><p>I checked the local API with a 16K context configuration and ran a short request with 32K configured. The short request demonstrated startup and generation. A full 32K workload would need a separate sustained test.</p></details>
-<div id="robot"><div class="tag">Embedded systems</div><h2>Living Machine</h2>
+<div id="robot"><div class="tag">Robotics · Arduino &amp; embedded systems</div><h2>Living Machine</h2>
+<p class="lead">I built this desktop robot by hand. I soldered headers, wired the boards, checked for shorts with a multimeter and programmed the ESP32 boards using the Arduino IDE. I then connected the physical build to a local voice assistant and LabWatch.</p>
+<div class="rig">
+<div class="facebox">
+<small>Motion demo · Simulation</small>
+<div class="boardface" aria-hidden="true"><div class="screen"><div class="eyes"><i></i><i></i></div></div></div>
+<div class="bearing"><span>10°</span><span>90°</span><span>170°</span></div>
+<label for="pan">Servo angle <output for="pan" id="degrees">90° · center</output></label>
+<input id="pan" type="range" min="10" max="170" step="2" value="90" aria-label="Simulated servo angle">
+</div>
+<div class="rigtext"><small>From the workbench</small><h3>Making the eyes follow the head</h3>
+<p>I connected a 2.8-inch ILI9341 display and a 9g servo to a NodeMCU-32S ESP32. My Arduino sketch moves the pupils with the servo and varies the time between blinks.</p>
+<p>The head initially jerked as it moved. I switched to two-degree steps and replaced an unreliable battery supply with wall power. I also corrected a motion sensor pin assignment and verified both sensor states.</p>
+<p><strong>Move the slider</strong> to try the same 10° to 170° range in the browser.</p></div></div>
+<div class="parts">
+<div><small>01 / Tracking</small><h3>Arduino UNO Q</h3><p>A Logitech C920 supplies video for face detection. The Arduino sends pan commands over Wi-Fi to the ESP32.</p></div>
+<div><small>02 / Sensing</small><h3>ESP32 sensor board</h3><p>I wired a DHT11, light sensor and infrared obstacle sensor to a separate board. A small OLED shows the readings once a second.</p></div>
+<div><small>03 / Lighting</small><h3>Pi 5 &amp; Pico 2 W</h3><p>Python on the Pi 5 uses ultrasonic distance readings to choose one of three colors. The Pico drives the WS2812 LED strip.</p></div>
+</div>
+<script>
+(()=>{
+const dial=document.getElementById('pan'),display=document.getElementById('degrees'),face=document.querySelector('.boardface');
+function point(){
+ const degrees=Number(dial.value),offset=(degrees-90)/80;
+ face.style.setProperty('--eye',offset*68+'%');
+ face.style.setProperty('--turn',offset*16+'deg');
+ display.textContent=degrees+'° · '+(offset===0?'center':offset<0?'left':'right');
+ dial.setAttribute('aria-valuetext',display.textContent);
+}
+dial.addEventListener('input',point);point();
+})();
+</script>
+
 <p class="lead">“Give me a LabWatch report” is a voice command I use at my desk. The assistant checks my lab and reads the results aloud. Select a signal below to follow it through the hardware.</p>
 <div class="signals"><div role="group" aria-label="Choose a signal" id="signalButtons"><button type="button" aria-pressed="true">Voice</button><button type="button" aria-pressed="false">Vision</button><button type="button" aria-pressed="false">Distance</button><button type="button" aria-pressed="false">Environment</button></div>
 <div aria-live="polite" aria-atomic="true" id="route"><ol><li>USB microphone</li><li>Fedora listener</li><li>LabWatch</li><li>USB speaker</li></ol><p>I routed lab requests directly to LabWatch so a spoken report can work independently of camera processing. My update prototype creates a pending request for review. Speech alone cannot authorize an update.</p></div></div>
-<details><summary>What I learned on the workbench</summary><p>I soldered headers and checked adjacent pins with a multimeter before applying power. When the servo became unreliable, I replaced the depleted battery supply with a wall-powered setup. I smoothed the motion with two-degree steps and coordinated pupil movement and randomized blinking on the TFT display.</p><p>I also corrected a PIR pin assignment that kept reporting motion. I verified that the reading switched between motion and clear, then tested distance readings and the no-echo case.</p></details></div></section>
+<details><summary>How I tested the electronics</summary><p>Before applying power, I checked for shorts between adjacent header pins. After fixing the PIR pin assignment, I verified both motion and clear readings. I also tested the ultrasonic sensor with a measurable distance and with no echo.</p></details></div></section>
 <script>
 (()=>{
  const panel=document.getElementById('route'),controls=document.querySelectorAll('#signalButtons button');
@@ -221,7 +303,7 @@ controls.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
 </script>
 <section id="recovery"><div class="tag">Field notes</div><h2>Troubleshooting and recovery</h2>
 <details open><summary>Restoring DNS after a power outage</summary><p>The Windows host could reach the gateway, but direct DNS queries to the domain controller failed. The physical network adapter held the host address while the Hyper-V virtual adapter had a fallback address. I moved the LAN settings to the virtual adapter and verified direct DNS resolution.</p></details>
-<details><summary>Testing a restore after a Veeam backup failed</summary><p>I found disk retries and a USB reset in the Windows event log. After a controlled shutdown, I changed USB ports and reran the backup. I read the 436.38 GiB backup chain, checked the full backup against its SHA-256 baseline and restored a file to a separate folder. The restored file matched the original. I also tested how the integrity check reports changed and missing files. This exercise covered file recovery. Full VM recovery and the cause of the USB timeout remain open.</p></details>
+<details id="veeam"><summary>Testing a restore after a Veeam backup failed</summary><p>I found disk retries and a USB reset in the Windows event log. After a controlled shutdown, I changed USB ports and reran the backup. I read the 436.38 GiB backup chain, checked the full backup against its SHA-256 baseline and restored a file to a separate folder. The restored file matched the original. I also tested how the integrity check reports changed and missing files. This exercise covered file recovery. Full VM recovery and the cause of the USB timeout remain open.</p></details>
 <details id="trust"><summary>Active Directory · Restoring trust on a Hyper-V host</summary><p>The host still reported domain membership, but its secure channel failed. I found mismatched domain identifiers. I verified local administrator access before removing the host from the domain and planned shutdowns around its virtual domain controller. When the graphical rejoin failed, I targeted the controller directly in PowerShell. The secure channel passed and both identifiers matched. I also restored Ansible connectivity to both machines after a credential expired. Across the recovery exercise, I documented 16 passing checks.</p></details>
 <details><summary>Keycloak · Recovering single sign-on for Grafana</summary><p>A token error led me to check the Docker containers. The identity provider was missing. I rebuilt Keycloak with persistent storage using Docker Compose, recreated the realm and accounts, renewed the OpenID Connect client credentials and verified sign-in through Grafana.</p><a class="evidence" href="https://github.com/chpmnk0924nd-dotcom/homelab-infrastructure/blob/main/security/keycloak-sso.md">Read the SSO recovery notes ↗</a></details>
 <details><summary>FreeBSD · Resolving conflicting service checks</summary><p>Nginx was running while the monitoring view reported the host down. I checked the web service and management connectivity separately and confirmed the host responded to the automation probe.</p></details>
@@ -234,6 +316,7 @@ controls.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
 <footer><div class="wrap"><strong>Nicholas Deno · IT portfolio</strong><a href="https://github.com/chpmnk0924nd-dotcom">GitHub ↗</a><a href="#top">Back to top ↑</a></div></footer>
 <script>function reveal(){const panel=document.getElementById(location.hash.slice(1));if(panel && panel.tagName==='DETAILS')panel.open=true}addEventListener('hashchange',reveal);reveal()</script>
 </body></html>
+
 
 
 
