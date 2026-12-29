@@ -56,6 +56,31 @@ html{scroll-padding-top:22px}
 @media(max-width:960px){#projects .cards{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .btn{font-size:13px;padding:10px 12px}.hero .quickrobot{font-size:14px}}
 @media(max-width:750px){.notes,#projects .cards{grid-template-columns:1fr}.record{padding:18px}.shortcuts{gap:8px 16px}.hero .btn{font-size:13px}#robot,main>section,#projects,#about{padding:38px 0}.gazeControls button{font-size:13px;padding:10px}.hero .row{gap:8px}.record h3{font-size:18px}}
 .cards .stack{font-size:13px;line-height:1.5;color:#425570;border-top:1px solid #e1ebf1;padding:12px 0;margin-top:auto;width:100%}.cards article a{margin-top:0}
+
+/* RestoreWatch recovery milestone - additive, scoped to new case study */
+#restorewatch-milestone .rw-evidence{background:#0b2036;color:#f7fbff;border:1px solid #234862;border-radius:16px;padding:clamp(18px,3.5vw,36px);margin:26px 0}
+#restorewatch-milestone .rw-evidence h3{font-size:clamp(20px,2.5vw,28px);margin:0 0 8px;line-height:1.25}
+#restorewatch-milestone .rw-evidence p{color:#d0e2f1;max-width:80ch;margin:8px 0}
+#restorewatch-milestone .rw-date{color:#75ebd6;font:600 13px system-ui;display:block;margin-bottom:12px}
+#restorewatch-milestone .rw-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px 0}
+#restorewatch-milestone .rw-metric{background:#112b45;border:1px solid #3a5b73;border-radius:11px;padding:18px 14px;min-width:0}
+#restorewatch-milestone .rw-metric strong{display:block;font-size:clamp(24px,3vw,38px);line-height:1.1;color:#77edd8;letter-spacing:-.045em;margin-bottom:10px}
+#restorewatch-milestone .rw-metric span{display:block;font-size:14px;font-weight:650;line-height:1.35}
+#restorewatch-milestone .rw-metric small{display:block;color:#c3d7e9;font-size:12px;line-height:1.55;margin-top:8px;letter-spacing:0}
+#restorewatch-milestone .rw-progress{display:flex;gap:5px;margin:14px 0 8px}
+#restorewatch-milestone .rw-progress span{height:12px;flex:1;background:#37546e;border-radius:3px}
+#restorewatch-milestone .rw-progress span:first-child{background:#77edd8}
+#restorewatch-milestone .rw-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;list-style:none;margin:18px 0;padding:0}
+#restorewatch-milestone .rw-flow li{padding:16px;border:1px solid #d6e2eb;border-top:3px solid #158a80;border-radius:10px;background:#fff;color:#425570;font-size:14px;min-width:0}
+#restorewatch-milestone .rw-flow b{display:block;color:#0a2038;font-size:16px;margin-bottom:6px}
+#restorewatch-milestone .rw-pass{color:#00675d;font-weight:700}
+#restorewatch-milestone .rw-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 18px;padding:0;list-style:none;margin:14px 0 20px}
+#restorewatch-milestone .rw-checks li{border-bottom:1px solid #d6e2eb;padding:9px 0;font-size:15px;overflow-wrap:anywhere}
+#restorewatch-milestone .rw-checks li::before{content:"\2713";color:#00675d;font-weight:700;margin-right:9px}
+#restorewatch-milestone .rw-checks li[data-result="due"]::before{content:"\2022";color:#79511b}
+#restorewatch-milestone .rw-gate{font-weight:650;padding:13px 16px;border-left:4px solid #ae6924;background:#fff4e6;color:#633b12;border-radius:0 8px 8px 0;font-size:15px}
+@media(max-width:850px){#restorewatch-milestone .rw-metrics,#restorewatch-milestone .rw-flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){#restorewatch-milestone .rw-metric{padding:13px 10px}#restorewatch-milestone .rw-metric strong{font-size:26px}#restorewatch-milestone .rw-flow,#restorewatch-milestone .rw-checks{grid-template-columns:1fr}#restorewatch-milestone .rw-evidence{padding:18px}}
 </style></head>
 <body id="top"><a href="#projects" class="skip">Skip to projects</a>
 <header><div class="wrap"><nav aria-label="Main"><a href="#top" aria-label="Nicholas Deno home"><b class="logo">ND</b><span>Nicholas Deno</span></a><a href="#projects">Projects</a><a href="#about">About</a><a href="#robot">Robotics</a><a href="#badges">Badges</a><a href="#contact">Contact</a><a href="https://github.com/chpmnk0924nd-dotcom">GitHub ↗</a></nav>
@@ -75,7 +100,7 @@ html{scroll-padding-top:22px}
 <g transform="translate(260 111)"><use href="#unit" y="114"/><use href="#unit" y="76"/><use href="#unit" y="38"/><use href="#unit"/><path d="M-45 0H-18L-9 -14 4 15 14 0H45" fill="none" stroke="#84ffe3" stroke-width="4"/></g>
 <use href="#node" x="71" y="105"/><use href="#node" x="449" y="105"/><use href="#node" x="71" y="288"/><use href="#node" x="449" y="288"/>
 <g fill="#b8e7fa" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="1"><text x="71" y="72">MONITORING</text><text x="449" y="72">IDENTITY</text><text x="71" y="341">BACKUPS</text><text x="449" y="341">AUTOMATION</text></g></svg></div></div></div></header>
-<main class="wrap"><div class="facts"><a href="#suite"><strong>16</strong> systems monitored</a><a href="#infrastructure"><strong>11</strong> Proxmox VMs</a><a href="#trust"><strong>16</strong> recovery checks passed</a><a href="#badges"><strong>11</strong> university badges</a></div><div id="explore" class="shortcuts" role="navigation" aria-label="Jump to a project"><a href="#tour">9-part lab tour</a><a href="#suite">LabWatch</a><a href="#maintenance">PatchWatch</a><a href="#robot">Living Machine</a><a href="#infrastructure">VMs &amp; DNS</a><a href="#firewall">Firewall</a><a href="#recovery">Recovery</a><a href="#ai">Genesis · 2 GPUs</a><a href="#apps">Code samples</a></div><section id="about" aria-labelledby="bio">
+<main class="wrap"><div class="facts"><a href="#suite"><strong>16</strong> systems monitored</a><a href="#infrastructure"><strong>11</strong> Proxmox VMs</a><a href="#trust"><strong>16</strong> recovery checks passed</a><a href="#badges"><strong>11</strong> university badges</a></div><div id="explore" class="shortcuts" role="navigation" aria-label="Jump to a project"><a href="#tour">9-part lab tour</a><a href="#suite">LabWatch</a><a href="#maintenance">PatchWatch</a><a href="#restorewatch-milestone">Verified recovery</a><a href="#robot">Living Machine</a><a href="#infrastructure">VMs &amp; DNS</a><a href="#firewall">Firewall</a><a href="#recovery">Recovery</a><a href="#ai">Genesis · 2 GPUs</a><a href="#apps">Code samples</a></div><section id="about" aria-labelledby="bio">
 <div><div class="tag">About me</div><h2 id="bio">Experience &amp; education</h2>
 <p>I’m pursuing an IT support or junior systems administration role. I put my coursework into practice in my homelab. When checking machines one at a time became tedious, I built LabWatch to show me which ones needed attention.</p><p>At Topre America I use a warehouse management system to keep inventory records accurate and inspect equipment before each shift. I bring that same habit to IT work by checking the starting condition and verifying what changed.</p>
 <p>Before pursuing IT, I spent 15 years in residential construction and crew leadership. I enjoy explaining technical ideas to new learners. As a volunteer with Back to Basics Youth Education at Thurgood Marshall High School, I taught students how to build AI chatbots in Python and discussed why cybersecurity matters.</p></div>
@@ -128,7 +153,7 @@ html{scroll-padding-top:22px}
 <article class="record"><h3>How I separate a successful backup from a successful recovery</h3>
 <p>I check whether the backup ran, how old the files are and which guests have coverage. Then I test the data. During a Veeam recovery exercise, I read a 436.38 GiB backup chain and restored a file to a separate location. Its SHA-256 hash matched the original.</p>
 <p>I also tested how my integrity check handles changed and missing files. The restore exercise verified one file. A complete VM restore would require a separate test.</p>
-<a class="evidence" href="#veeam">Read the USB storage incident ↓</a></article>
+<a class="evidence" href="#veeam">Read the USB storage incident ↓</a> <a class="evidence" href="#restorewatch-milestone">See the verified VM recovery milestone ↓</a></article>
 </section><section id="maintenance" class="collection"><div class="tag">Automation</div><h2>PatchWatch</h2><p class="lead">I used scheduled tasks on Windows and remote APT and DNF jobs on Linux. After one authorized Windows Server restart, I verified that the host returned, the follow-up scan found zero pending updates and the restart flag cleared.</p>
 <div id="approval"><small>PatchWatch · Interactive simulation</small>
 <h3>Can this restart proceed?</h3>
@@ -140,7 +165,75 @@ html{scroll-padding-top:22px}
 <a href="#patch">Read the original restart checks ↓</a>
 </div>
 
-<article class="record"><h3>A voice request stops at the approval queue</h3><p>I taught the listener to recognize a misheard Wazuh server name and confirm the target in two stages. In the end-to-end test, the request reached the queue and no update started. I separately ran executor self-tests and a live preflight. The installed Wazuh version was current and the cluster reported green.</p></article></section><section id="labwatch" aria-labelledby="study"><div class="tag">LabWatch / Case study</div>
+<article class="record"><h3>A voice request stops at the approval queue</h3><p>I taught the listener to recognize a misheard Wazuh server name and confirm the target in two stages. In the end-to-end test, the request reached the queue and no update started. I separately ran executor self-tests and a live preflight. The installed Wazuh version was current and the cluster reported green.</p></article></section>
+
+<section id="restorewatch-milestone" class="collection" aria-labelledby="restorewatch-milestone-title">
+  <div class="tag">Disaster recovery &amp; change management · December 2026</div>
+  <h2 id="restorewatch-milestone-title">PatchWatch + RestoreWatch: verified recovery before patching</h2>
+  <p class="lead">I extended my homelab automation beyond taking backups. PatchWatch now requires a fresh, protected and integrity-verified NAS recovery point before authorized maintenance on enrolled Proxmox guests. RestoreWatch tracks that backup integrity and separately records whether a restored VM actually boots and its services respond.</p>
+
+  <div class="rw-evidence">
+    <span class="rw-date">Recorded results · December 29, 2026</span>
+    <h3>From backup coverage to tested recoverability</h3>
+    <p>Verified results from the restored RestoreWatch dashboard, not simulated data or a live public connection.</p>
+    <div class="rw-metrics">
+      <div class="rw-metric"><strong>100%</strong><span>Backup coverage</span><small>15 of 15 registered guests current; zero stale or missing.</small></div>
+      <div class="rw-metric"><strong>19/19</strong><span>NAS archives verified</span><small>19 recorded SHA-256 baselines; no reported integrity issues.</small></div>
+      <div class="rw-metric"><strong>1/11</strong><span>Production recovery tests passed</span><small>Wazuh pilot passed; 10 guests remain due in this cycle.</small></div>
+      <div class="rw-metric"><strong>19m 05s</strong><span>Wazuh recovery pilot</span><small>Archive restored, boot and all four key services verified.</small></div>
+    </div>
+    <div class="rw-progress" role="img" aria-label="One of eleven production VM recovery tests passed; ten are due"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <p>Monthly production recovery rotation: 1 passed, 10 due. Backup coverage includes test guests, a template and a container; the 11-VM recovery rotation covers production VMs only.</p>
+  </div>
+
+  <h3>How the maintenance gate works</h3>
+  <ol class="rw-flow">
+    <li><b>01 · Authorize</b>Validate the administrator's approval, expected target and maintenance policy.</li>
+    <li><b>02 · Protect</b>Create a new protected Proxmox VM backup on separate NFS NAS storage.</li>
+    <li><b>03 · Verify</b>Require successful backup task, compressed archive and VMA checks, a fresh SHA-256 fingerprint and a target-bound receipt.</li>
+    <li><b>04 · Maintain</b>Allow the approved update only when the gate passes; check package and service health after maintenance.</li>
+  </ol>
+  <p class="rw-gate">No verified recovery point = no patch. Missing, stale, mismatched or failed verification evidence blocks maintenance; administrator approval and restart safeguards remain separate.</p>
+
+  <div class="notes">
+    <article class="record">
+      <h3>PatchWatch · Fail-closed maintenance</h3>
+      <p>I implemented the mandatory backup gate for eight automated Proxmox targets: Wazuh and seven additional guests. Exact guest identity, request freshness and the backup receipt are checked before package changes. Restricted SSH commands limit the backup channel to its designated task. The dedicated Wazuh route also preserves version-bound approval and ordered upgrade safeguards.</p>
+      <p>In a live Wazuh maintenance run, the protected NAS backup and archive verification completed before the Ubuntu update route proceeded. The final check reported all required services active and zero pending APT upgrades. The later SHA-256 requirement was added and tested separately.</p>
+    </article>
+    <article class="record">
+      <h3>RestoreWatch · Continuous integrity monitoring</h3>
+      <p>I built a daily integrity patrol for retained NAS archives, with a monthly full re-verification against saved SHA-256 baselines. The catalog records failures and changed or missing archives rather than treating a successful backup task as proof of data integrity.</p>
+      <p>The existing weekly backup schedule remains intact. A restricted read-only reporting channel feeds the LabWatch dashboard with verification totals, timestamps, recovery results and history. The dashboard distinguishes stale or unavailable reports from a current successful scan.</p>
+    </article>
+  </div>
+
+  <article class="record">
+    <h3>Live recovery test · Wazuh Server</h3>
+    <p>I restored a protected NAS archive into a separate temporary Proxmox VM on dedicated restore storage. Before starting the clone, I isolated its network interfaces so it could not conflict with the production server. I checked the expected archive SHA-256, guest identity, boot and service health through the guest agent, then stopped the clone and verified its cleanup.</p>
+    <ul class="rw-checks">
+      <li>Protected archive and SHA-256 verified</li>
+      <li>Restore to isolated temporary VM: passed</li>
+      <li>Guest boot and hostname: verified</li>
+      <li>Wazuh manager: active</li>
+      <li>Wazuh indexer: active</li>
+      <li>Wazuh dashboard: active</li>
+      <li>Filebeat: active</li>
+      <li>Temporary VM shutdown and cleanup: confirmed</li>
+    </ul>
+    <p><span class="rw-pass">PASSED</span> · 19 minutes, 5 seconds. The monthly rotation is installed for 11 production VMs, scheduled at 2:00 a.m. Eastern, Monday through Saturday, one guest per run. Successful temporary tests can be cleaned up automatically; failures are retained for review. Guests without a usable guest agent may receive restore-only evidence, not a boot or application-health pass.</p>
+    <p>Archive verification is not equivalent to a successful restore, and an isolated boot test does not prove every application dependency will work in production. The Wazuh pilot is the completed live recovery test; the remaining ten are still due.</p>
+  </article>
+
+  <article class="record">
+    <h3>Incident investigation · Restoring accurate dashboard coverage</h3>
+    <p>RestoreWatch initially showed outdated backup records even though newer NAS archives existed. I traced the discrepancy to the scheduled PostgreSQL importer on the Ubuntu automation server. After confirming that the database server's address had changed, I verified network reachability, backed up the collector configuration, corrected the database endpoint and reran the existing scheduled workflow.</p>
+    <p>The collector imported 15 current guests and wrote a new history batch. The dashboard returned to 100% backup coverage while retaining all historical records, with the original coverage scan distinguished from the live recovery report.</p>
+  </article>
+  <p class="credit">Tools used: Python, Flask, PostgreSQL, PowerShell, SSH, systemd, Proxmox VE, NFS, VMA, Zstandard, SHA-256 and the QEMU guest agent.</p>
+  <a class="evidence" href="#maintenance">Back to PatchWatch ↑</a>
+</section>
+<section id="labwatch" aria-labelledby="study"><div class="tag">LabWatch / Case study</div>
 <h2 id="study">Why did Windows still show a security warning?</h2>
 <p>My update scan found zero pending updates, but LabWatch still showed “Security Updates Required.” I needed to know whether the machine needed another update or a restart to finish the last one.</p>
 <div class="example"><small>Interactive example · Simulated data</small><h3>Windows update status</h3>
